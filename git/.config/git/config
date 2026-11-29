@@ -52,3 +52,5 @@
 	smudge = git-lfs smudge -- %f
 	process = git-lfs filter-process
 	required = true
+[alias]
+	pending = "!f() {\n  echo \"=== UNCOMMITTED & UNTRACKED (NON-IGNORED) ===\"\n  git status -s\n  echo \"\\n=== IGNORED FILES & FOLDERS ===\"\n  git ls-files --others --ignored --exclude-standard --directory\n  echo \"\\n=== UNPUSHED COMMITS ===\"\n  git log --branches --not --remotes --oneline\n  echo \"\\n=== STASHES ===\"\n  git stash list\n}; f"
