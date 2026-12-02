@@ -4,12 +4,17 @@
   "control-center-margin-bottom": 10,
   "notification-grouping": false,
   "widgets": [
+    "calendar",
     "title",
     "inhibitors",
     "notifications",
     "buttons-grid"
   ],
   "widget-config": {
+    "calendar": {
+      "show-day-label": false,
+      "show-date-label": false
+    },
     "buttons-grid": {
       "buttons-per-row": 2,
       "actions": [

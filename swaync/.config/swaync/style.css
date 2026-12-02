@@ -27,6 +27,7 @@
     padding: 24px 20px 12px;
     border-radius: 0;
     border-bottom: 2px dashed;
+    border-top: 2px dashed;
 }
 
 .widget-title > label, .widget-inhibitors > label {
@@ -172,4 +173,22 @@
 
 .widget-buttons-grid > flowbox > flowboxchild > button.toggle:checked:hover {
     background-color: @hover-active;
+}
+
+/* Calendar */
+.widget-calendar .calendar-container calendar {
+    background-color: @base-light;
+    color: @fg;
+    border: 2px solid @border;
+}
+.widget-calendar .calendar-container calendar > header stack.month label,
+.widget-calendar .calendar-container calendar > header > label.year,
+.widget-calendar .calendar-container calendar > grid > label.day-name {
+    font-weight: bold;
+}
+
+.widget-calendar .calendar-container calendar > grid > label.day-number:selected,
+.widget-calendar .calendar-container calendar > grid > label.day-number:checked {
+    background-color: @danger;
+    border-radius: 6px;
 }
