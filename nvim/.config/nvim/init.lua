@@ -34,7 +34,10 @@ vim.opt.termguicolors = true
 -- Show hex-char@column-number in ruler in statusline.
 vim.opt.rulerformat = '0x%B@%c'
 
-vim.keymap.set('n', '<Esc>', '<CMD>nohlsearch<CR>', { desc = '<ESC> will also clear highlights' })
+vim.keymap.set('n', '<Esc><Esc>', function()
+  vim.cmd('nohlsearch')
+  vim.api.nvim_buf_clear_namespace(0, vim.api.nvim_create_namespace('nvim.multicursor'), 0, -1)
+end, { desc = 'Clear highlights and multicursor' })
 
 vim.keymap.set('n', '<leader>h', '<C-w><C-h>', { desc = 'Move focus to the left window' })
 vim.keymap.set('n', '<leader>l', '<C-w><C-l>', { desc = 'Move focus to the right window' })
