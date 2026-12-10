@@ -88,7 +88,7 @@ vim.keymap.set('n', '<leader>cf', '<CMD>CopyFilename<CR>', { desc = 'Copy absolu
 vim.api.nvim_create_autocmd('TextYankPost', {
   desc = 'Highlight when yanking (copying) text',
   group = vim.api.nvim_create_augroup('highlight-yank', { clear = true }),
-  callback = function() vim.hl.on_yank() end,
+  callback = function() vim.hl.hl_op() end,
 })
 
 -- Run file
@@ -156,7 +156,7 @@ vim.api.nvim_create_autocmd('FileType', {
   pattern = 'markdown',
   callback = function()
     vim.opt_local.textwidth = 80
-    vim.opt_local.colorcolumn = { 80 }
+    vim.opt.colorcolumn:append('80')
   end,
 })
 
