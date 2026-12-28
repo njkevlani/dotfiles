@@ -1,3 +1,4 @@
+---
 gui:
   theme:
     selectedLineBgColor:
@@ -12,9 +13,6 @@ gui:
 
 git:
   overrideGpg: true
-
-  diffRenderers:
-    - command: delta --paging=never
 
 customCommands:
   - key: P
