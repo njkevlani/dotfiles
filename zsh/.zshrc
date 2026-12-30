@@ -24,8 +24,6 @@ fi
 # This helps in seprating words by given chars when performing actions like backward-word.
 WORDCHARS=${WORDCHARS//[.\/]/}
 
-
-
 # python virtual env
 alias py3="source $HOME/.local/share/py3-venv/bin/activate"
 
@@ -78,7 +76,10 @@ wt_rm() {
 }
 
 port() {
-    [[ -z "$1" ]] && { echo "Usage: port <port> [kill]"; return 1; }
+    [[ -z "$1" ]] && {
+        echo "Usage: port <port> [kill]"
+        return 1
+    }
     if [[ "$2" == "kill" ]]; then
         local pids=$(lsof -ti :"$1")
         [[ -n "$pids" ]] && echo "$pids" | xargs kill -9 && echo "Killed port $1" || echo "No process on port $1"
