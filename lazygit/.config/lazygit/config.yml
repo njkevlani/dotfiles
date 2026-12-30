@@ -5,6 +5,8 @@ gui:
       - reverse
       - bold
 
+  nerdFontsVersion: "3"
+
   sidePanels:
     - [files]
     - [branches, remotes, worktrees]
