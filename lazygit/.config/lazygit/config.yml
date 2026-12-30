@@ -1,10 +1,5 @@
 ---
 gui:
-  theme:
-    selectedLineBgColor:
-      - reverse
-      - bold
-
   nerdFontsVersion: "3"
 
   sidePanels:
